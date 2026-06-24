@@ -1,0 +1,20 @@
+{
+  "backpack": {
+    "name": "Sauce Labs Backpack",
+    "add_id": "#add-to-cart-sauce-labs-backpack",
+    "remove_id": "#remove-sauce-labs-backpack",
+    "price": 29.99
+  },
+  "bike_light": {
+    "name": "Sauce Labs Bike Light",
+    "add_id": "#add-to-cart-sauce-labs-bike-light",
+    "remove_id": "#remove-sauce-labs-bike-light",
+    "price": 9.99
+  },
+  "bolt_tshirt": {
+    "name": "Sauce Labs Bolt T-Shirt",
+    "add_id": "#add-to-cart-sauce-labs-bolt-t-shirt",
+    "remove_id": "#remove-sauce-labs-bolt-t-shirt",
+    "price": 15.99
+  }
+}
